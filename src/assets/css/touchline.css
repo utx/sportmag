@@ -612,6 +612,7 @@ figure.photo figcaption .credit a { color: inherit; text-decoration-color: var(-
 .shots--3 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
 .shots figure.photo img { aspect-ratio: 16 / 9; object-fit: cover; }
 .shots figure.photo.tall img { aspect-ratio: auto; }
+.shots figure.photo.fit img { object-fit: contain; }
 figure.photo .blank { display: block; border-bottom: 2px dotted var(--ink-3); height: 1.4em; margin-top: 6px; }
 
 /* two-column comparison table (hype translator, point of view, etc.) */

@@ -85,7 +85,8 @@ As shown: Sydney FC 11 (including an OFC Champions League and an Australia Cup),
   screenshots from Ali-A's video "Fortnite Infinite Is HERE! (Everything New)" (the creator
   encourages it). Used throughout Chug Jug issue 002, cropped to leave out the face-cam, and
   credited **"Screenshot: Ali-A, used with permission"** in photos.json. The video itself
-  is kept out of the repo.
+  is kept out of the repo. Chug Jug issue 003 (science special) reuses screenshots from the
+  same video under the same permission and credit.
 - **cj002, collaboration art (7 Dec 2026).** The publisher confirmed permission to show
   collab characters (Thor and the Marvel weapons, Shakira, Drake, Star Wars). Added official
   renders, news art and screenshots to cj002, credited "Image: Epic Games / Fortnite, used

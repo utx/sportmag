@@ -1,0 +1,96 @@
+<div class="shots wide">
+  <figure class="photo"><img src="img/shot-split-map.jpg" alt="The map screen showing the safe zone divided into two smaller circles inside a pink storm" loading="lazy"/><figcaption><b>Two circles, one map.</b> After a Storm split, the safe zone becomes two smaller circles. <span class="credit">@@shot-split-map</span></figcaption></figure>
+  <figure class="photo"><img src="img/shot-storm-split.jpg" alt="A player beside a white rock as the subtitle reads Announcer: The Storm has split!" loading="lazy"/><figcaption><b>"The Storm has split!"</b> Choose your circle carefully. <span class="credit">@@shot-storm-split</span></figcaption></figure>
+</div>
+
+<p>Every match of Fortnite is secretly a maths lesson about circles. The safe zone is a circle, the Storm keeps shrinking it, and this season, late in a match, the announcer may cry <em>"The Storm has split!"</em> and turn one circle into two. <span class="tag tag--fact">Fact</span> So here's a question worth winning for: when the circle gets smaller, how much room do you actually lose? The answer is surprising, and it might change where you stand.</p>
+
+<aside class="box box--word side">
+  <h4>Word Watch</h4>
+  <dl>
+    <dt>Radius<small>noun · say RAY-dee-us</small></dt>
+    <dd>The distance from the centre of a circle to its edge. <span class="fam">Plural: radii (say RAY-dee-eye). Related: radiate, radial</span></dd>
+    <dt>Diameter<small>noun · say dy-AM-ih-ter</small></dt>
+    <dd>The distance straight across a circle, through the centre. It's always twice the radius. <span class="fam">"Dia-" means across, as in diagonal and diagram</span></dd>
+    <dt>Circumference<small>noun · say ser-KUM-fuh-renss</small></dt>
+    <dd>The distance all the way around the edge of a circle. <span class="fam">"Circum-" means around, as in circumnavigate (to sail around the world)</span></dd>
+    <dt>Proportion<small>noun · say pruh-POR-shun</small></dt>
+    <dd>A part of something compared with the whole, such as "a quarter of the space". <span class="fam">Family: proportional · proportionate · portion</span></dd>
+  </dl>
+</aside>
+
+<h3><small>Step one</small>Area means "how much room"</h3>
+<p>The <strong>area</strong> of a shape is how much flat space it covers, measured in squares. Squares are easy: a square 5 tiles wide and 5 tiles long covers 5 × 5 = 25 tiles. Circles are trickier, because their curved edges never line up neatly with square tiles. Luckily, there's a beautiful shortcut.</p>
+
+<h3><small>Step two</small>The radius-square trick</h3>
+<p>Take any circle and draw a square whose sides are the same length as the circle's <span class="ww">radius</span>. Call it a <strong>radius square</strong>. Here's the amazing part: <em>every</em> circle, tiny or gigantic, has an area of a little more than <strong>three</strong> of its own radius squares. <span class="tag tag--fact">Fact</span></p>
+
+<div class="g" data-epub="g-cj3-circle">
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: a circle with radius 4 tiles drawn on a grid, inside a square 8 tiles wide made of four radius squares, one shaded. The circle covers a little over three of the four radius squares. Right: the rule, area is about 3.14 times radius times radius, with an example: radius 10 gives 10 times 10 is 100, times 3.14 is 314.">
+  <rect width="720" height="360" fill="#fff8ec"/>
+  <g transform="translate(40 30)">
+    <g stroke="#c9bfd8" stroke-width="1">
+      <path d="M0 0 H300 M0 37.5 H300 M0 75 H300 M0 112.5 H300 M0 150 H300 M0 187.5 H300 M0 225 H300 M0 262.5 H300 M0 300 H300"/>
+      <path d="M0 0 V300 M37.5 0 V300 M75 0 V300 M112.5 0 V300 M150 0 V300 M187.5 0 V300 M225 0 V300 M262.5 0 V300 M300 0 V300"/>
+    </g>
+    <rect x="150" y="0" width="150" height="150" fill="#ffb21a" opacity=".45"/>
+    <rect x="0" y="0" width="300" height="300" fill="none" stroke="#2b2240" stroke-width="3"/>
+    <path d="M150 0 V300 M0 150 H300" stroke="#2b2240" stroke-width="2" stroke-dasharray="6 5"/>
+    <circle cx="150" cy="150" r="150" fill="#1b8cff" fill-opacity=".28" stroke="#1b8cff" stroke-width="5"/>
+    <line x1="150" y1="150" x2="300" y2="150" stroke="#ff3b4f" stroke-width="5"/>
+    <circle cx="150" cy="150" r="6" fill="#2b2240"/>
+    <text x="225" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ff3b4f">radius = 4</text>
+    <text x="225" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#2b2240">one radius</text>
+    <text x="225" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#2b2240">square: 4 × 4 = 16</text>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#2b2240">
+    <text x="372" y="56" font-size="16" font-weight="700">The big square = 4 radius squares.</text>
+    <text x="372" y="80" font-size="16" font-weight="700">The circle fills a bit over 3 of them.</text>
+    <rect x="372" y="104" width="316" height="86" rx="10" fill="#1d1257"/>
+    <text x="530" y="138" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="22" letter-spacing="1" fill="#fff">AREA ≈ 3.14 × r × r</text>
+    <text x="530" y="168" text-anchor="middle" font-size="14" fill="#ffd24a">quick version: 3 × r × r</text>
+    <text x="372" y="226" font-size="15">This circle: 4 × 4 = 16 tiles per radius square.</text>
+    <text x="372" y="248" font-size="15">16 × 3.14 ≈ <tspan font-weight="700">50 tiles</tspan> (count them!)</text>
+    <text x="372" y="284" font-size="15">A circle with radius 10:</text>
+    <text x="372" y="306" font-size="15">10 × 10 = 100, × 3.14 = <tspan font-weight="700">314 tiles</tspan>.</text>
+  </g>
+</svg>
+</div><!--/g-->
+
+<p>That "little more than three" is a very famous number. It's 3.14159... and its digits go on forever without repeating, so mathematicians give it a name: <strong>pi</strong> (say "pie"), written <strong>π</strong>. <span class="tag tag--fact">Fact</span> So the rule is:</p>
+<p><strong>Area of a circle = π × radius × radius</strong>, or roughly <strong>3.14 × r × r</strong>. For a quick estimate in your head, use 3.</p>
+
+<h3><small>Step three</small>The shrinking circle</h3>
+<p>Let's invent a safe zone with a radius of 10 tiles. (Our numbers are made up to keep the maths friendly, but the maths works for any circle.) Its area is 10 × 10 × 3.14 = <strong>314 tiles</strong>.</p>
+<p>Now the Storm closes in and the radius <em>halves</em>, to 5 tiles. You might expect half the room to be left. Let's check: 5 × 5 × 3.14 = <strong>78.5 tiles</strong>. That's only about a <strong>quarter</strong> of the space! <span class="tag tag--fact">Fact</span></p>
+<p>Why? Because the radius gets used <em>twice</em> in the rule. Halve it, and you're doing half × half, which is a quarter. So the <span class="ww">proportion</span> of room you lose is much bigger than it looks on the map. A circle that seems "a bit smaller" might be squeezing everybody into a space four times more crowded.</p>
+
+<h3><small>Step four</small>The Storm-split puzzle</h3>
+<p>Here's one to test your friends. The Storm splits one circle of radius 10 into two circles, each with radius 5. Do the two new circles have the same room as the old one?</p>
+<ul>
+  <li>Old circle: 10 × 10 × 3.14 = 314 tiles.</li>
+  <li>Each new circle: 5 × 5 × 3.14 = 78.5 tiles. Two of them: 157 tiles.</li>
+</ul>
+<p>So the two small circles together hold only <strong>half</strong> the space of the big one. A split doesn't just divide the players; it squashes them. Expect fights to break out very quickly. <span class="tag tag--opinion">Opinion</span></p>
+
+<div class="box box--fact">
+  <h4>From Fortnite to football</h4>
+  <p>Imagine a real safe zone with a radius of 400 metres. Its area is about 3.14 × 400 × 400 ≈ 500,000 square metres. A big football pitch covers about 7,000 square metres, so that circle would hold roughly <strong>70 football pitches</strong>. Halve the radius to 200 metres and you're down to about 18 pitches. <span class="tag tag--guess">Estimate</span></p>
+  <p><strong>A bit of history:</strong> about 2,250 years ago the Greek mathematician <strong>Archimedes</strong> worked out that π is between 3<sup>10</sup>/<sub>71</sub> and 3<sup>1</sup>/<sub>7</sub>, by drawing shapes with 96 sides inside and outside a circle. <span class="tag tag--fact">Fact</span> Fans of π now celebrate <strong>Pi Day</strong> on 14 March, because in American date order that's 3/14.</p>
+</div>
+
+<p><strong>Try this:</strong> on squared paper, draw a circle with a radius of 5 squares (a compass, or a pencil tied to a piece of string, works well). Count the whole squares inside it, then add the bits of squares together. You should get close to 78. If you do, you've just discovered π for yourself.</p>
+
+<div class="box box--skill">
+  <h4>Word Splash: half, two, three, four <small>Number prefixes</small></h4>
+  <p>Maths borrows lots of <strong>number prefixes</strong> from Latin and Greek. Learn them, and hundreds of words suddenly make sense:</p>
+  <ul>
+    <li><b class="hl">semi-</b> (half): a <em>semi</em>circle is half a circle; a <em>semi</em>-final is the match before the final.</li>
+    <li><b class="hl">bi-</b> (two): a <em>bi</em>cycle has two wheels; <em>bi</em>noculars are for two eyes.</li>
+    <li><b class="hl">tri-</b> (three): a <em>tri</em>angle has three angles; a <em>tri</em>athlon has three sports.</li>
+    <li><b class="hl">quad-</b> (four): a <em>quad</em>rilateral has four sides; to <em>quad</em>ruple is to multiply by four.</li>
+    <li><b class="hl">cent-</b> (hundred): a <em>cent</em>ury is a hundred years; a <em>cent</em>ipede supposedly has a hundred feet.</li>
+  </ul>
+  <p>Our shrinking circle in one sentence: halve the radius and the area falls to a quarter; double the radius and the area <b class="hl">quadruples</b>.</p>
+  <p class="try">How many wheels does a tricycle have? What would you call a squad of four players, using a number prefix? Then find out how many legs a centipede really has (it's almost never a hundred).</p>
+</div>
