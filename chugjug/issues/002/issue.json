@@ -6,7 +6,7 @@
   "cover": "cover.html",
   "cover_headline": "The Bottomless Jug",
   "editor_letter": "editor.html",
-  "description": "Fortnite Infinite explained: no more chapters, a brand-new Continent behind a colossal Wall, Infinite runs, meteor invasions, new weapons and Sprites, the battle pass, a first-person mode, and an English upgrade hidden in every article.",
+  "description": "Fortnite Infinite explained: no more chapters, a brand-new Continent behind a colossal Wall, Infinite runs, meteor invasions, new weapons and Sprites, the battle pass, the story of Thor from Viking god to Fortnite, a first-person mode, and an English upgrade hidden in every article.",
   "articles": [
     {
       "slug": "bottomless-jug",
@@ -81,21 +81,33 @@
       "byline": "Battle pass · Available until 3 March 2027"
     },
     {
-      "slug": "jugment-day",
-      "file": "07-jugment-day.html",
+      "slug": "chug-of-thunder",
+      "file": "07-chug-of-thunder.html",
       "page": 31,
+      "section": "Character file",
+      "style": "legendary",
+      "toc_title": "Chug of Thunder",
+      "title_html": "Chug of <em>Thunder</em>",
+      "dek": "Thor is the face of Fortnite Infinite, but he's more than a thousand years older than the Battle Bus. From Viking god to comic-book hero to film star to level 85: the story of the god of thunder, and the hammer only the worthy can lift.",
+      "toc_dek": "Thor's story, from Viking myths to Fortnite Infinite.",
+      "byline": "Character file · Myth, Marvel and Fortnite"
+    },
+    {
+      "slug": "jugment-day",
+      "file": "08-jugment-day.html",
+      "page": 35,
       "section": "Item Shop",
       "style": "legendary",
       "toc_title": "Jug-ment Day",
       "title_html": "Jug-ment <em>Day</em>",
-      "dek": "The shop has dug up some Chapter 1 royalty to celebrate the new era. We rate the pick of it out of five Chug Jugs, and show you how to build a verdict that actually convinces people.",
+      "dek": "The shop has dug up some Chapter 1 royalty to celebrate the new era, alongside Drake and Star Wars. We rate the pick of it out of five Chug Jugs, and show you how to build a verdict that actually convinces people.",
       "toc_dek": "Item Shop verdicts, and how to write a convincing one.",
       "byline": "Item Shop · as it stood on Monday 7 December"
     },
     {
       "slug": "i-player",
-      "file": "08-i-player.html",
-      "page": 34,
+      "file": "09-i-player.html",
+      "page": 38,
       "section": "New mode",
       "style": "rare",
       "toc_title": "I, Player",
@@ -106,8 +118,8 @@
     },
     {
       "slug": "storm-warning",
-      "file": "09-storm-warning.html",
-      "page": 36,
+      "file": "10-storm-warning.html",
+      "page": 40,
       "section": "Stay smart",
       "style": "rare",
       "toc_title": "Storm Warning",
@@ -118,8 +130,8 @@
     },
     {
       "slug": "snap-decision",
-      "file": "10-snap-decision.html",
-      "page": 39,
+      "file": "11-snap-decision.html",
+      "page": 43,
       "section": "Screenshots",
       "style": "epic",
       "toc_title": "Snap Decision",
@@ -130,8 +142,8 @@
     },
     {
       "slug": "mini-shield-quiz",
-      "file": "11-quiz.html",
-      "page": 42,
+      "file": "12-quiz.html",
+      "page": 46,
       "section": "Quiz",
       "style": "legendary",
       "toc_title": "Mini Shield Quiz",
@@ -143,7 +155,7 @@
     {
       "slug": "jug-of-words",
       "file": "@glossary",
-      "page": 44,
+      "page": 48,
       "section": "Word bank",
       "style": "epic",
       "toc_title": "Jug of Words",

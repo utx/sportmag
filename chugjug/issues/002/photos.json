@@ -83,6 +83,9 @@
  "shakira": {
   "credit": "Image: Epic Games / Fortnite, used with permission"
  },
+ "shot-bp-thor": {
+  "credit": "Screenshot: Ali-A, used with permission"
+ },
  "shot-burdie": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
@@ -132,6 +135,9 @@
   "credit": "Screenshot: Ali-A, used with permission"
  },
  "shot-mjolnir-locked": {
+  "credit": "Screenshot: Ali-A, used with permission"
+ },
+ "shot-mjolnir-worthy": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
  "shot-mystery": {
@@ -238,5 +244,8 @@
  },
  "wall-warden-peely": {
   "credit": "Image: Epic Games / Fortnite"
+ },
+ "winge-thor-giants": {
+  "credit": "Painting: Mårten Eskil Winge, Tor's Fight with the Giants (1872), Nationalmuseum, Stockholm. Public domain, via Wikimedia Commons"
  }
 }
