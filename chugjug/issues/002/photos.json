@@ -1,6 +1,12 @@
 {
+ "ahsoka-clone-wars": {
+  "credit": "Image: Epic Games / Fortnite, used with permission"
+ },
  "airfoil": {
   "credit": "Image: Epic Games / Fortnite"
+ },
+ "anakin-clone-wars": {
+  "credit": "Image: Epic Games / Fortnite, used with permission"
  },
  "aria": {
   "credit": "Image: Epic Games / Fortnite"
@@ -16,6 +22,15 @@
  },
  "cyberspy-siren": {
   "credit": "Image: Epic Games / Fortnite"
+ },
+ "doomsday-thor": {
+  "credit": "Image: Epic Games / Fortnite, used with permission"
+ },
+ "drake": {
+  "credit": "Image: Epic Games / Fortnite, used with permission"
+ },
+ "drizzy": {
+  "credit": "Image: Epic Games / Fortnite, used with permission"
  },
  "firebrand": {
   "credit": "Image: Epic Games / Fortnite"
@@ -38,23 +53,35 @@
  "infinity": {
   "credit": "Image: Epic Games / Fortnite"
  },
+ "mandalorian-pen-ink": {
+  "credit": "Image: Epic Games / Fortnite, used with permission"
+ },
  "map": {
   "credit": "Map: Epic Games / Fortnite, via fortnite-api.com. Markers added by The Chug Jug."
+ },
+ "news-drake": {
+  "credit": "Image: Epic Games / Fortnite, used with permission"
  },
  "news-first-person": {
   "credit": "Image: Epic Games / Fortnite"
  },
+ "news-hammer": {
+  "credit": "Image: Epic Games / Fortnite, used with permission"
+ },
  "news-infinite": {
   "credit": "Image: Epic Games / Fortnite"
  },
- "news-new-era": {
-  "credit": "Image: Epic Games / Fortnite"
+ "news-key-art": {
+  "credit": "Image: Epic Games / Fortnite, used with permission"
  },
  "polar-patroller": {
   "credit": "Image: Epic Games / Fortnite"
  },
  "rosie": {
   "credit": "Image: Epic Games / Fortnite"
+ },
+ "shakira": {
+  "credit": "Image: Epic Games / Fortnite, used with permission"
  },
  "shot-burdie": {
   "credit": "Screenshot: Ali-A, used with permission"
@@ -83,6 +110,9 @@
  "shot-farm": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
+ "shot-gambit": {
+  "credit": "Screenshot: Ali-A, used with permission"
+ },
  "shot-invasion-drop": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
@@ -95,7 +125,13 @@
  "shot-level-up": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
+ "shot-lightning": {
+  "credit": "Screenshot: Ali-A, used with permission"
+ },
  "shot-meteor": {
+  "credit": "Screenshot: Ali-A, used with permission"
+ },
+ "shot-mjolnir-locked": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
  "shot-mystery": {
@@ -155,6 +191,9 @@
  "shot-storm-split": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
+ "shot-stormbreaker": {
+  "credit": "Screenshot: Ali-A, used with permission"
+ },
  "shot-thermal": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
@@ -181,6 +220,9 @@
  },
  "steelsight": {
   "credit": "Image: Epic Games / Fortnite"
+ },
+ "the-boy": {
+  "credit": "Image: Epic Games / Fortnite, used with permission"
  },
  "triumph": {
   "credit": "Image: Epic Games / Fortnite"

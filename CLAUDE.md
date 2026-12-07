@@ -49,11 +49,13 @@ https://utx.github.io/sportmag/chugjug/ (issues in `chugjug/issues/NNN/`, same b
 - Epic's Fan Content Policy (https://legal.epicgames.com/epicgames/fan-art-policy) applies:
   the disclaimer is in every page footer and the Kindle edition (MAGS config in build.py);
   never look official, never link to cheats/hacks, non-commercial only.
-- Images: Epic's own assets only. Use fortnite-api.com (v1/map with POI coordinates,
-  v2/shop, v2/cosmetics, v2/news/br) and Epic's lobby news art. Do NOT show official art of
-  collaboration characters owned by other companies (Sonic, Pac-Man, FNAF, Marvel, horror
-  films, celebrities, etc.) — filter by `series`/`set`; mention them in text only. Credit
-  images in photos.json with {"credit": "Image: Epic Games / Fortnite"}.
+- Images: Epic's own assets. Use fortnite-api.com (v1/map with POI coordinates,
+  v2/shop, v2/cosmetics, v2/news/br) and Epic's lobby news art. Credit images in photos.json
+  with {"credit": "Image: Epic Games / Fortnite"}.
+- Collaboration characters (Marvel, Star Wars, music stars such as Drake and Shakira, etc.):
+  the publisher confirmed permission on 7 Dec 2026 to show their official art and gameplay
+  screenshots. Credit them {"credit": "Image: Epic Games / Fortnite, used with permission"}.
+  Still skip horror and other age-inappropriate collabs (FNAF, horror films, Doki Doki, etc.).
 - Map markers: world (x, y) -> 2048px map image: px = 975 + 0.00658·x, py = 1016 + 0.00661·y
   (re-check against the labelled map each season).
 - Age-appropriate: skip horror collabs in picks, never pressure spending, "ask a grown-up".
