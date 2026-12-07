@@ -47,10 +47,34 @@
  "infinites-case": {
   "credit": "Image: Epic Games / Fortnite"
  },
+ "infinity": {
+  "credit": "Image: Epic Games / Fortnite"
+ },
  "infinity-brella": {
   "credit": "Image: Epic Games / Fortnite"
  },
- "infinity": {
+ "ls-asher-pov": {
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "ls-barrier-bay-brawl": {
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "ls-nana-fight": {
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "ls-peely-remembrance": {
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "ls-ride-warden": {
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "ls-the-wardens": {
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "ls-wallbreak": {
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "ls-warden-ambush": {
   "credit": "Image: Epic Games / Fortnite"
  },
  "mandalorian-pen-ink": {
@@ -116,10 +140,10 @@
  "shot-gambit": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
- "shot-invasion-drop": {
+ "shot-invasion": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
- "shot-invasion": {
+ "shot-invasion-drop": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
  "shot-lakeside": {
@@ -143,10 +167,10 @@
  "shot-mystery": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
- "shot-new-loot-2": {
+ "shot-new-loot": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
- "shot-new-loot": {
+ "shot-new-loot-2": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
  "shot-relics-dino": {
@@ -215,10 +239,16 @@
  "shot-victory": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
- "shot-wall-walkers-rv": {
+ "shot-wall-beyond": {
+  "credit": "Screenshot: Ali-A, used with permission"
+ },
+ "shot-wall-front": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
  "shot-wall-walkers": {
+  "credit": "Screenshot: Ali-A, used with permission"
+ },
+ "shot-wall-walkers-rv": {
   "credit": "Screenshot: Ali-A, used with permission"
  },
  "snowfoot": {
@@ -245,7 +275,13 @@
  "wall-warden-peely": {
   "credit": "Image: Epic Games / Fortnite"
  },
+ "wall-watcher": {
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "wardens-wings": {
+  "credit": "Image: Epic Games / Fortnite"
+ },
  "winge-thor-giants": {
-  "credit": "Painting: Mårten Eskil Winge, Tor's Fight with the Giants (1872), Nationalmuseum, Stockholm. Public domain, via Wikimedia Commons"
+  "credit": "Painting: M\u00e5rten Eskil Winge, Tor's Fight with the Giants (1872), Nationalmuseum, Stockholm. Public domain, via Wikimedia Commons"
  }
 }
