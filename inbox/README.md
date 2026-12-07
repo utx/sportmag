@@ -80,4 +80,9 @@ As shown: Sydney FC 11 (including an OFC Champions League and an Australia Cup),
 - Draw our own Touchline SVG to go with it: a Sydney FC-focused trophy shelf, split by trophy type (Premierships, Championships, cups, continental).
 
 ## Done
-(nothing yet)
+
+- **cj002, Ali-A screenshots (7 Dec 2026).** The publisher confirmed full permission to use
+  screenshots from Ali-A's video "Fortnite Infinite Is HERE! (Everything New)" (the creator
+  encourages it). Used throughout Chug Jug issue 002, cropped to leave out the face-cam, and
+  credited **"Screenshot: Ali-A, used with permission"** in photos.json. The video itself
+  is kept out of the repo.

@@ -381,6 +381,15 @@ tr.star td { font-weight: bold; }
 .cover-img img { max-width: 100%; }
 .toc li { margin-bottom: 0.4em; }
 .checklist { list-style: square; }
+.tag { font-weight: bold; font-size: 0.75em; text-transform: uppercase; letter-spacing: 0.05em; }
+.tag::before { content: "["; } .tag::after { content: "]"; }
+.box--skill { border-width: 2px; border-style: dashed; }
+.try { font-weight: bold; }
+.fam { display: block; font-size: 0.85em; font-style: italic; }
+.shots figure { margin: 0.8em 0; }
+.blank { display: block; border-bottom: 1px dotted #000; height: 1.2em; }
+table.swap td:first-child { font-weight: bold; text-align: left; }
+table.swap td, table.swap th { text-align: left; }
 """
 
 

@@ -60,3 +60,14 @@ https://utx.github.io/sportmag/chugjug/ (issues in `chugjug/issues/NNN/`, same b
 - Fortnite.com blocks automated access; use fortnite-api.com plus several news write-ups
   (cross-check) for patch details.
 - Kindle: issue codes are prefixed "cj" (e.g. cj001); kindle/Code.gs handles both magazines.
+- **Sneakily educational (from cj002):** pitch the writing above a typical 9-year-old's reading
+  level and build English skills naturally. Every article has a Word Watch box with word families
+  (`<span class="fam">Family: …</span>` inside the `dd`) and one **Word Splash** skill box
+  (`.box--skill`: a short lesson with examples from the game and a `<p class="try">` exercise,
+  e.g. homophones, puns, comparatives, point-reason-evidence, point of view, captions, hyperbole).
+  Tag statements with `.tag--fact`, `.tag--claim` ("Creator claim"), `.tag--opinion`, `.tag--guess`.
+  The quiz has six game questions and four language questions, including one recycled word.
+- Creator videos may be used for screenshots and ideas when the publisher has confirmed
+  permission (see inbox/README.md): crop out face-cams, credit "Screenshot: <creator>, used
+  with permission", quote creators accurately (check the transcript) and tag their claims.
+  Each issue is a Chug Jug special, not a retelling of the video.

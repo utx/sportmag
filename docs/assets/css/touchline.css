@@ -198,6 +198,7 @@ body::after {
   font-size: 11.6cqw; line-height: .86; color: var(--ink);
 }
 .cover__lead-head span { color: var(--red); }
+.cover__lead-head--long { font-size: 8.8cqw; }
 .cover__lead-sub { font-family: var(--body); font-size: 2.35cqw; line-height: 1.32; color: var(--ink-2); margin: 1.2cqw 0 0 auto; max-width: 44cqw; }
 
 .cover__foot {
@@ -580,3 +581,48 @@ figure.photo figcaption .credit a { color: inherit; text-decoration-color: var(-
 .cover--cj .cover__unofficial { position: absolute; left: 3.6cqw; bottom: 1cqw; font-family: var(--label); font-size: 1.25cqw; letter-spacing: .08em; color: #8f86c9; text-transform: uppercase; }
 
 .cover--cj .cover__lines { top: 31cqw; gap: 4.4cqw; }
+
+/* ==========================================================================
+   ENGLISH SKILLS (Chug Jug issue 2 onwards)
+   ========================================================================== */
+/* Word Splash: one short English-skills box per article */
+.box--skill { border-top: 6px solid var(--sky); background: linear-gradient(180deg, #faf8ff, var(--white) 60%); }
+.box--skill h4::before { content: "✦ "; color: var(--sky); }
+.box--skill h4 small { display: block; font-family: var(--label); font-weight: 600; text-transform: none; letter-spacing: .02em; font-size: .95rem; color: var(--ink-3); margin-top: 2px; }
+.box--skill .try { border-top: 1px dashed var(--rule); padding-top: 8px; margin-top: 8px; font-weight: 600; }
+.box--skill .try::before { content: "Your turn: "; font-family: var(--label); font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--sky-deep); }
+.box--skill ul { margin: .2em 0 .6em; }
+.box--skill b.hl { background: linear-gradient(transparent 55%, rgba(143,60,255,.25) 55%); }
+
+/* word family line inside Word Watch */
+.box--word dd .fam { display: block; font-family: var(--label); font-weight: 600; font-size: .9rem; color: var(--ink-3); margin-top: 2px; }
+.glossary dd .fam { display: block; font-family: var(--label); font-weight: 600; font-size: .85rem; color: var(--ink-3); }
+
+/* fact / claim / opinion tags in running text */
+.tag { display: inline-block; font-family: var(--label); font-weight: 800; font-size: .72rem; line-height: 1.5; text-transform: uppercase; letter-spacing: .08em; padding: 0 6px; border-radius: 3px; vertical-align: 2px; color: #fff; white-space: nowrap; }
+.tag--fact { background: var(--grass); }
+.tag--claim { background: #e98b0c; }
+.tag--opinion { background: var(--sky); }
+.tag--guess { background: #8b929c; }
+.tag-key { display: flex; flex-wrap: wrap; gap: 8px 16px; font-family: var(--label); font-weight: 600; font-size: .95rem; color: var(--ink-2); margin: .4em 0 1.2em; }
+
+/* screenshot galleries */
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 1.6em 0; }
+.shots figure.photo { margin: 0; }
+.shots--3 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.shots figure.photo img { aspect-ratio: 16 / 9; object-fit: cover; }
+.shots figure.photo.tall img { aspect-ratio: auto; }
+figure.photo .blank { display: block; border-bottom: 2px dotted var(--ink-3); height: 1.4em; margin-top: 6px; }
+
+/* two-column comparison table (hype translator, point of view, etc.) */
+table.swap { width: 100%; border-collapse: collapse; background: var(--white); font-size: 1rem; margin: 1.2em 0 1.6em; }
+.swap caption { text-align: left; font-family: var(--display); text-transform: uppercase; font-size: 1.5rem; padding-bottom: 6px; }
+.swap th { background: var(--ink); color: var(--paper); font-family: var(--label); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .85rem; padding: 7px 10px; text-align: left; }
+.swap td { padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; line-height: 1.4; }
+.swap td:first-child { font-weight: 700; white-space: nowrap; }
+.swap td em { color: var(--ink-3); }
+@media (max-width: 600px) {
+  table.swap { font-size: .92rem; }
+  .swap th, .swap td { padding: 6px 7px; }
+  .swap td:first-child { white-space: normal; }
+}
