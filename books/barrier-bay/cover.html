@@ -1,0 +1,66 @@
+<style>
+#cover { position: relative; width: 800px; height: 1280px; overflow: hidden; background: #071a3d; font-family: "Barlow Condensed", sans-serif; }
+#cover .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; filter: saturate(1.15) brightness(.95); }
+#cover .shade { position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(4,14,40,.95) 0%, rgba(4,14,40,.62) 25%, rgba(4,14,40,.05) 44%, rgba(4,14,40,.1) 58%, rgba(4,14,40,.9) 82%, #040e28 100%); }
+#cover .loop { position: absolute; left: 50%; top: 640px; transform: translate(-50%, -50%); width: 900px; opacity: .55; }
+
+#cover .top { position: absolute; left: 0; right: 0; top: 26px; text-align: center; color: #fff; }
+#cover .presents { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 25px; letter-spacing: .22em; text-transform: uppercase; }
+#cover .presents i { font-style: normal; color: #5fe3ff; }
+#cover .presents svg { width: 26px; height: 34px; }
+
+#cover .title { position: absolute; left: 0; right: 0; top: 80px; text-align: center; transform: rotate(-3deg) skewX(-6deg); }
+#cover .title div { font-family: "Anton", sans-serif; line-height: .9; text-transform: uppercase;
+  -webkit-text-stroke: 7px #061433; paint-order: stroke fill; letter-spacing: .01em;
+  text-shadow: 3px 3px 0 #061433, 6px 6px 0 #061433, 9px 9px 0 #061433, 12px 12px 0 #061433, 15px 15px 0 #2fb8ff, 18px 18px 0 #2fb8ff, 24px 26px 18px rgba(0,0,0,.55); }
+#cover .t0 { font-size: 66px; color: #fff; }
+#cover .t1 { font-size: 150px; color: #5fe3ff; }
+#cover .t2 { font-size: 96px; color: #ffd23f; margin-top: 6px; }
+
+#cover .ribbon { position: absolute; left: 50%; top: 560px; transform: translateX(-50%) rotate(-3deg); white-space: nowrap;
+  background: #fff; color: #061433; font-weight: 800; font-size: 29px; letter-spacing: .04em; text-transform: uppercase;
+  padding: 8px 28px 9px; border: 5px solid #061433; box-shadow: 8px 8px 0 #061433; }
+#cover .ribbon b { color: #0a7bd6; }
+
+#cover .hero { position: absolute; filter: drop-shadow(0 14px 18px rgba(0,0,0,.7)); }
+#cover .h-rosie { height: 540px; left: 50%; transform: translateX(-50%); bottom: 150px; }
+#cover .h-peely { height: 470px; left: -40px; bottom: 175px; transform: rotate(-4deg); }
+#cover .h-aria { height: 470px; right: -40px; bottom: 175px; transform: rotate(4deg); }
+
+#cover .stamp { position: absolute; right: 22px; top: 680px; transform: rotate(9deg); width: 170px; height: 170px; border-radius: 50%;
+  background: #ffd23f; border: 6px solid #061433; box-shadow: 7px 7px 0 #061433; text-align: center; color: #061433; padding-top: 30px; }
+#cover .stamp div { font-family: "Anton", sans-serif; font-size: 31px; line-height: 1.04; text-transform: uppercase; }
+
+#cover .foot { position: absolute; left: 0; right: 0; bottom: 0; height: 160px; padding: 0 30px; color: #fff; }
+#cover .chips { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; margin-top: 8px; }
+#cover .chips span { background: rgba(255,255,255,.12); border: 3px solid #5fe3ff; border-radius: 30px; padding: 3px 14px 4px;
+  font-weight: 800; font-size: 22px; letter-spacing: .05em; text-transform: uppercase; }
+#cover .ver { text-align: center; font-weight: 700; font-size: 22px; letter-spacing: .14em; text-transform: uppercase; color: #a8e6ff; margin-top: 12px; }
+#cover .unoff { text-align: center; font-weight: 600; font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: #8fa6d6; margin-top: 7px; }
+</style>
+<div id="cover">
+  <img class="bg" src="art/era-island.jpg" alt=""/>
+  <div class="shade"></div>
+  <svg class="loop" viewBox="0 0 400 200"><path d="M200 100 C 150 30, 40 30, 40 100 S 150 170, 200 100 S 360 30, 360 100 S 250 170, 200 100 Z" fill="none" stroke="#5fe3ff" stroke-width="10"/></svg>
+
+  <img class="hero h-peely" src="img/o-wall-warden-peely.png" alt=""/>
+  <img class="hero h-aria" src="img/o-aria.png" alt=""/>
+  <img class="hero h-rosie" src="img/o-rosie.png" alt=""/>
+
+  <div class="top"><span class="presents">
+    <svg viewBox="0 0 40 52"><path d="M8 14c0-4 3-6 6-7V2h12v5c3 1 6 3 6 7v30c0 3-2 5-5 5H13c-3 0-5-2-5-5z" fill="#5fc4ff" stroke="#fff" stroke-width="3"/><path d="M8 24h24v8H8z" fill="#ffd23f"/></svg>
+    The <i>Chug Jug</i> presents</span></div>
+
+  <div class="title"><div class="t0">The</div><div class="t1">Barrier Bay</div><div class="t2">Field Guide</div></div>
+
+  <div class="ribbon">Everything you need for <b>Fortnite Infinite</b></div>
+
+  <div class="stamp"><div>Win.<br/>Drop.<br/>Repeat.</div></div>
+
+  <div class="foot">
+    <div class="chips"><span>The Atlas</span><span>Infinite Runs</span><span>New Loot</span><span>Sprites</span><span>LEGO</span></div>
+    <div class="ver">Infinite · Season 1 · December 2026</div>
+    <div class="unoff">An unofficial Fortnite fan book · Not made or endorsed by Epic Games</div>
+  </div>
+</div>

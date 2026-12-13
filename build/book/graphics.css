@@ -120,3 +120,45 @@ body { font-family: "Barlow Condensed", sans-serif; }
 .mapfig.wide { height: auto; }
 .pill { display: inline-block; background: #fff; border: 3px solid #111; border-radius: 30px; padding: 3px 12px 4px; font-weight: 800;
   font-size: 20px; text-transform: uppercase; line-height: 1.1; }
+
+/* ---------- extra map markers + key (Barrier Bay Field Guide) ---------- */
+.pin.vault { background: #fff; color: #111; border-style: dashed; width: 26px; height: 26px; font-size: 13px; line-height: 18px; }
+.pin.ruin { background: #777; color: #fff; width: 26px; height: 26px; font-size: 13px; line-height: 18px; border-radius: 6px; }
+.mapkey2 { display: flex; flex-wrap: wrap; gap: 4px 0; margin-top: 8px; border: 4px solid #111; border-radius: 12px; padding: 8px 10px; }
+.mapkey2 span { flex: 0 0 50%; font-weight: 800; font-size: 17px; text-transform: uppercase; line-height: 1.2; }
+.mapkey2 b { display: inline-block; min-width: 28px; background: #111; color: #fff; border-radius: 6px; text-align: center; margin-right: 6px; }
+.mapkey2 .pin { position: static; display: inline-block; transform: none; vertical-align: middle; margin-right: 6px; font-style: normal; text-align: center; }
+.maproute { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+/* ---------- flowchart, timeline, grids ---------- */
+.flow { display: flex; flex-direction: column; align-items: center; gap: 0; }
+.flow__box { width: 520px; border: 5px solid #111; border-radius: 14px; padding: 10px 16px; text-align: center; background: #fff; }
+.flow__box.dark { background: #111; color: #fff; }
+.flow__box b { display: block; font-family: "Anton", sans-serif; font-weight: 400; font-size: 28px; text-transform: uppercase; line-height: 1.05; }
+.flow__box span { display: block; font-weight: 700; font-size: 18px; line-height: 1.2; margin-top: 3px; }
+.flow__arrow { font-family: "Anton", sans-serif; font-size: 34px; line-height: 1; padding: 2px 0; }
+.flow__row { display: flex; gap: 14px; }
+.flow__row .flow__box { width: 253px; }
+.tl { border-left: 8px solid #111; margin-left: 20px; padding-left: 0; }
+.tl__item { position: relative; padding: 4px 0 12px 26px; }
+.tl__item::before { content: ""; position: absolute; left: -17px; top: 8px; width: 22px; height: 22px; border-radius: 50%; background: #fff; border: 5px solid #111; }
+.tl__item.big::before { background: #111; }
+.tl__item b { display: block; font-family: "Anton", sans-serif; font-weight: 400; font-size: 24px; text-transform: uppercase; line-height: 1.05; }
+.tl__item span { display: block; font-weight: 700; font-size: 18px; line-height: 1.2; }
+.grid { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.grid .slot { flex: 0 0 132px; }
+.grid.wide .slot { flex: 0 0 180px; }
+.grid .slot img { width: 104px; height: 104px; }
+.grid.tall .slot img { width: 150px; height: 170px; object-fit: contain; }
+.big10 { display: flex; flex-direction: column; gap: 6px; }
+.big10 div { display: flex; align-items: center; gap: 12px; border: 4px solid #111; border-radius: 12px; padding: 6px 12px; }
+.big10 i { flex: 0 0 46px; height: 46px; border-radius: 50%; background: #111; color: #fff; font-style: normal; font-family: "Anton", sans-serif; font-size: 26px; line-height: 46px; text-align: center; }
+.big10 b { font-family: "Anton", sans-serif; font-weight: 400; font-size: 23px; text-transform: uppercase; line-height: 1.05; }
+.big10 span { display: block; font-weight: 700; font-size: 17px; line-height: 1.15; }
+.cal { display: flex; gap: 10px; }
+.cal__day { flex: 1; border: 5px solid #111; border-radius: 14px; overflow: hidden; text-align: center; }
+.cal__day .m { background: #111; color: #fff; font-weight: 800; font-size: 18px; letter-spacing: .14em; text-transform: uppercase; padding: 4px 0; }
+.cal__day .d { font-family: "Anton", sans-serif; font-size: 64px; line-height: 1.05; }
+.cal__day .w { font-weight: 800; font-size: 17px; text-transform: uppercase; line-height: 1.1; padding: 0 6px 8px; }
+.mapfig .pin.t-S { z-index: 2; }
+.big10 p { margin: 0; }

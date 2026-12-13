@@ -1,0 +1,362 @@
+{
+ "w-shatterpoint-shotgun": {
+  "file": "w-shatterpoint-shotgun.png",
+  "source": "https://fortnite.weirdgloop.org/images/Shatterpoint_Shotgun_-_Weapon_-_Fortnite.png?121be",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Shatterpoint_Shotgun_-_Weapon_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "w-knock-tally-shotgun": {
+  "file": "w-knock-tally-shotgun.png",
+  "source": "https://fortnite.weirdgloop.org/images/Knock_Tally_Shotgun_-_Weapon_-_Fortnite.png?c0d94",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Knock_Tally_Shotgun_-_Weapon_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "w-thunder-shotgun": {
+  "file": "w-thunder-shotgun.png",
+  "source": "https://fortnite.weirdgloop.org/images/Thunder_Shotgun_-_Weapon_-_Fortnite.png?28b42",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Thunder_Shotgun_-_Weapon_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "w-stampede-smg": {
+  "file": "w-stampede-smg.png",
+  "source": "https://fortnite.weirdgloop.org/images/Stampede_SMG_-_Weapon_-_Fortnite.png?b51ef",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Stampede_SMG_-_Weapon_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "w-veiled-precision-smg": {
+  "file": "w-veiled-precision-smg.png",
+  "source": "https://fortnite.weirdgloop.org/images/Veiled_Precision_SMG_-_Weapon_-_Fortnite.png?2fc81",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Veiled_Precision_SMG_-_Weapon_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "w-last-gasp-pistol": {
+  "file": "w-last-gasp-pistol.png",
+  "source": "https://fortnite.weirdgloop.org/images/Last_Gasp_Pistol_-_Weapon_-_Fortnite.png?8bedb",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Last_Gasp_Pistol_-_Weapon_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "w-lancehead-pistol": {
+  "file": "w-lancehead-pistol.png",
+  "source": "https://fortnite.weirdgloop.org/images/Lancehead_Pistol_-_Weapon_-_Fortnite.png?22560",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Lancehead_Pistol_-_Weapon_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "w-shield-breaker-ar": {
+  "file": "w-shield-breaker-ar.png",
+  "source": "https://fortnite.weirdgloop.org/images/Shield_Breaker_AR_-_Weapon_-_Fortnite.png?7a83f",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Shield_Breaker_AR_-_Weapon_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "w-crown-holder-ar": {
+  "file": "w-crown-holder-ar.png",
+  "source": "https://fortnite.weirdgloop.org/images/Crown_Holder_AR_-_Weapon_-_Fortnite.png?aaf96",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Crown_Holder_AR_-_Weapon_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "w-striker-ar": {
+  "file": "w-striker-ar.png",
+  "source": "https://fortnite.weirdgloop.org/images/Modular_Striker_AR_-_Weapon_-_Fortnite.png?5a3b6",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Striker_AR_-_Weapon_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "w-wall-warden-dmr": {
+  "file": "w-wall-warden-dmr.png",
+  "source": "https://fortnite.weirdgloop.org/images/Wall_Warden_DMR_-_Weapon_-_Fortnite.png?352a5",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Wall_Warden_DMR_-_Weapon_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-wall-walkers": {
+  "file": "i-wall-walkers.png",
+  "source": "https://fortnite.weirdgloop.org/images/Wall_Walkers_-_Item_-_Fortnite.png?2d254",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Wall_Walkers_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-infinite-anchor": {
+  "file": "i-infinite-anchor.png",
+  "source": "https://fortnite.weirdgloop.org/images/Infinite_Anchor_-_Item_-_Fortnite.png?d07c7",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Infinite_Anchor_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-portable-extractor": {
+  "file": "i-portable-extractor.png",
+  "source": "https://fortnite.weirdgloop.org/images/Portable_Extractor_-_Item_-_Fortnite.png?c118b",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Portable_Extractor_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-sprite-locator": {
+  "file": "i-sprite-locator.png",
+  "source": "https://fortnite.weirdgloop.org/images/Sprite_Locator_-_Item_-_Fortnite.png?1d668",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Sprite_Locator_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-victory-crown": {
+  "file": "i-victory-crown.png",
+  "source": "https://fortnite.weirdgloop.org/images/Victory_Crown_-_Item_-_Fortnite.png?3edaf",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Victory_Crown_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-bandages": {
+  "file": "i-bandages.png",
+  "source": "https://fortnite.weirdgloop.org/images/Bandage_%28v11.00%29_-_Item_-_Fortnite.png?85c08",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Bandages_-_Healing_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-med-kit": {
+  "file": "i-med-kit.png",
+  "source": "https://fortnite.weirdgloop.org/images/Med_Kit_-_Item_-_Fortnite.png?8762b",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Med_Kit_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-mini-shield": {
+  "file": "i-mini-shield.png",
+  "source": "https://fortnite.weirdgloop.org/images/Small_Shield_Potion_%28v11.00%29_-_Item_-_Fortnite.png?fdebd",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Small_Shield_Potion_(v11.00)_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-shield-potion": {
+  "file": "i-shield-potion.png",
+  "source": "https://fortnite.weirdgloop.org/images/Shield_Potion_%28v11.00%29_-_Item_-_Fortnite.png?06200",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Shield_Potion_(v11.00)_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-shield-keg": {
+  "file": "i-shield-keg.png",
+  "source": "https://fortnite.weirdgloop.org/images/Shield_Keg_-_Item_-_Fortnite.png?5b802",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Shield_Keg_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-chug-splash": {
+  "file": "i-chug-splash.png",
+  "source": "https://fortnite.weirdgloop.org/images/Chug_Splash_-_Item_-_Fortnite.png?239ae",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Chug_Splash_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-slurp-juice": {
+  "file": "i-slurp-juice.png",
+  "source": "https://fortnite.weirdgloop.org/images/Slurp_Juice_-_Item_-_Fortnite.png?15d2e",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Slurp_Juice_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-chili-chug-splash": {
+  "file": "i-chili-chug-splash.png",
+  "source": "https://fortnite.weirdgloop.org/images/Chili_Chug_Splash_-_Item_-_Fortnite.png?33408",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Chili_Chug_Splash_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-shockwave-grenade": {
+  "file": "i-shockwave-grenade.png",
+  "source": "https://fortnite.weirdgloop.org/images/Shockwave_Grenade_-_Item_-_Fortnite.png?01be4",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Shockwave_Grenade_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-crash-pad-jr": {
+  "file": "i-crash-pad-jr.png",
+  "source": "https://fortnite.weirdgloop.org/images/Crash_Pad_Jr._-_Item_-_Fortnite.png?e5bbb",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Crash_Pad_Jr._-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-clinger": {
+  "file": "i-clinger.png",
+  "source": "https://fortnite.weirdgloop.org/images/Clinger_-_Item_-_Fortnite.png?4c638",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Clinger_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-shield-bubble-jr": {
+  "file": "i-shield-bubble-jr.png",
+  "source": "https://fortnite.weirdgloop.org/images/Shield_Bubble_Jr._-_Item_-_Fortnite.png?7643f",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Shield_Bubble_Jr._-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-grappler": {
+  "file": "i-grappler.png",
+  "source": "https://fortnite.weirdgloop.org/images/Grappler_-_Item_-_Fortnite.png?20645",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Grappler_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-flowberry-mist": {
+  "file": "i-flowberry-mist.png",
+  "source": "https://fortnite.weirdgloop.org/images/FlowBerry_Mist_Grenade_-_Item_-_Fortnite.png?96e8f",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:FlowBerry_Mist_Grenade_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-golden-apple": {
+  "file": "i-golden-apple.png",
+  "source": "https://fortnite.weirdgloop.org/images/Golden_Apple_-_Item_-_Fortnite.png?c724c",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Golden_Apple_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "i-sprite-dust": {
+  "file": "i-sprite-dust.png",
+  "source": "https://fortnite.weirdgloop.org/images/Sprite_Dust_-_Item_-_Fortnite.png?2c1b9",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Sprite_Dust_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-fixem": {
+  "file": "s-fixem.png",
+  "source": "https://fortnite.weirdgloop.org/images/Fixem_-_Item_-_Fortnite.png?0e6de",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Fixem_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-infinite-fixem": {
+  "file": "s-infinite-fixem.png",
+  "source": "https://fortnite.weirdgloop.org/images/Infinite_Fixem_-_Item_-_Fortnite.png?0cc90",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Infinite_Fixem_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-stitchup": {
+  "file": "s-stitchup.png",
+  "source": "https://fortnite.weirdgloop.org/images/Stitchup_-_Item_-_Fortnite.png?fb8cb",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Stitchup_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-infinite-stitchup": {
+  "file": "s-infinite-stitchup.png",
+  "source": "https://fortnite.weirdgloop.org/images/Infinite_Stitchup_-_Item_-_Fortnite.png?72406",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Infinite_Stitchup_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-specks": {
+  "file": "s-specks.png",
+  "source": "https://fortnite.weirdgloop.org/images/Specks_-_Item_-_Fortnite.png?2ecd2",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Specks_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-infinite-specks": {
+  "file": "s-infinite-specks.png",
+  "source": "https://fortnite.weirdgloop.org/images/Infinite_Specks_-_Item_-_Fortnite.png?edd45",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Infinite_Specks_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-burdie": {
+  "file": "s-burdie.png",
+  "source": "https://fortnite.weirdgloop.org/images/Burdie_-_Item_-_Fortnite.png?5f960",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Burdie_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-infinite-burdie": {
+  "file": "s-infinite-burdie.png",
+  "source": "https://fortnite.weirdgloop.org/images/Infinite_Burdee_-_Item_-_Fortnite.png?9bc9c",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Infinite_Burdee_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-durrry": {
+  "file": "s-durrry.png",
+  "source": "https://fortnite.weirdgloop.org/images/Durrry_-_Item_-_Fortnite.png?511a2",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Durrry_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-infinite-durrry": {
+  "file": "s-infinite-durrry.png",
+  "source": "https://fortnite.weirdgloop.org/images/Infinite_Durrry_-_Item_-_Fortnite.png?a91fe",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Infinite_Durrry_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-maddival": {
+  "file": "s-maddival.png",
+  "source": "https://fortnite.weirdgloop.org/images/Maddival_-_Item_-_Fortnite.png?703e2",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Maddival_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-infinite-maddival": {
+  "file": "s-infinite-maddival.png",
+  "source": "https://fortnite.weirdgloop.org/images/Infinite_Maddival_-_Item_-_Fortnite.png?afbb7",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Infinite_Maddival_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-nox": {
+  "file": "s-nox.png",
+  "source": "https://fortnite.weirdgloop.org/images/Nox_-_Item_-_Fortnite.png?dc7e1",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Nox_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-infinite-nox": {
+  "file": "s-infinite-nox.png",
+  "source": "https://fortnite.weirdgloop.org/images/Infinite_Nox_-_Item_-_Fortnite.png?7a847",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Infinite_Nox_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-cammo": {
+  "file": "s-cammo.png",
+  "source": "https://fortnite.weirdgloop.org/images/Cammo_-_Item_-_Fortnite.png?b26ec",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Cammo_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-infinite-cammo": {
+  "file": "s-infinite-cammo.png",
+  "source": "https://fortnite.weirdgloop.org/images/Infinite_Cammo_-_Item_-_Fortnite.png?37f7d",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Infinite_Cammo_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-dirk": {
+  "file": "s-dirk.png",
+  "source": "https://fortnite.weirdgloop.org/images/Dirk_-_Item_-_Fortnite.png?7a0ee",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Dirk_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-infinite-dirk": {
+  "file": "s-infinite-dirk.png",
+  "source": "https://fortnite.weirdgloop.org/images/Infinite_Dirk_-_Item_-_Fortnite.png?3df40",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Infinite_Dirk_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-fin": {
+  "file": "s-fin.png",
+  "source": "https://fortnite.weirdgloop.org/images/Fin_-_Item_-_Fortnite.png?8fac8",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Fin_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-infinite-fin": {
+  "file": "s-infinite-fin.png",
+  "source": "https://fortnite.weirdgloop.org/images/Infinite_Fin_-_Item_-_Fortnite.png?84e22",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Infinite_Fin_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-nox-out-of-time": {
+  "file": "s-nox-out-of-time.png",
+  "source": "https://fortnite.weirdgloop.org/images/Nox_%28Out_of_Time%29_-_Item_-_Fortnite.png?a50c0",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Nox_(Out_of_Time)_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-water": {
+  "file": "s-water.png",
+  "source": "https://fortnite.weirdgloop.org/images/Water_Sprite_-_Item_-_Fortnite.png?83625",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Water_Sprite_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-ghost": {
+  "file": "s-ghost.png",
+  "source": "https://fortnite.weirdgloop.org/images/Ghost_Sprite_-_Item_-_Fortnite.png?fad72",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Ghost_Sprite_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-peeky-peely": {
+  "file": "s-peeky-peely.png",
+  "source": "https://fortnite.weirdgloop.org/images/Peeky_Peely_Sprite_-_Item_-_Fortnite.png?3a20b",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Peeky_Peely_Sprite_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-air": {
+  "file": "s-air.png",
+  "source": "https://fortnite.weirdgloop.org/images/Air_Sprite_-_Item_-_Fortnite.png?8715f",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Air_Sprite_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-seven": {
+  "file": "s-seven.png",
+  "source": "https://fortnite.weirdgloop.org/images/Seven_Sprite_-_Item_-_Fortnite.png?7e35b",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Seven_Sprite_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-aura": {
+  "file": "s-aura.png",
+  "source": "https://fortnite.weirdgloop.org/images/Aura_Sprite_-_Item_-_Fortnite.png?31f82",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Aura_Sprite_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ },
+ "s-zero-point": {
+  "file": "s-zero-point.png",
+  "source": "https://fortnite.weirdgloop.org/images/Zero_Point_Sprite_-_Item_-_Fortnite.png?d7b87",
+  "file_page": "https://fortnite.weirdgloop.org/w/File:Zero_Point_Sprite_-_Item_-_Fortnite.png",
+  "credit": "Image: Epic Games / Fortnite"
+ }
+}

@@ -1,0 +1,137 @@
+{
+  "title": "The Barrier Bay Field Guide",
+  "subtitle": "Everything you need for Fortnite Infinite, Season 1",
+  "series": "The Chug Jug presents",
+  "date": "2026-12-13",
+  "version_note": "Fortnite Infinite: Season 1, update v44.00, as it was in mid-December 2026. Facts checked 13 December 2026.",
+  "description": "An unofficial Fortnite fan book: a field guide to Barrier Bay and the first season of Fortnite Infinite, from the Out of Time live event to Infinite Runs, the new loot, Sprites, the first-person mode and every LEGO Fortnite set.",
+  "chapters": [
+    {
+      "file": "00-before-you-drop.html",
+      "title": "Before You Drop",
+      "kicker": "Start here",
+      "toc": "How to use this book",
+      "label": "Start here",
+      "dek": "A brand-new continent, a brand-new way to win, and a book to help you make sense of both."
+    },
+    {
+      "file": "01-out-of-time.html",
+      "title": "Out of Time",
+      "kicker": "The story so far",
+      "toc": "The live event that ended the chapters",
+      "number": 1,
+      "dek": "More than nineteen million players, one ship, one stowaway Sprite, and the end of everything we knew about Fortnite's story."
+    },
+    {
+      "file": "02-shake-it-up.html",
+      "title": "Shake It Up",
+      "kicker": "What changed",
+      "toc": "The ten biggest changes",
+      "number": 2,
+      "dek": "Epic didn't just tweak the recipe this time. It threw out the cookbook. Here are the ten changes that matter most."
+    },
+    {
+      "file": "03-the-atlas.html",
+      "title": "The Atlas",
+      "kicker": "Every named place",
+      "toc": "A tour of all 14 named locations",
+      "number": 3,
+      "dek": "Snowy summits, glowing rivers, a museum of Fortnite history and a service station with a very strange secret. Welcome to Barrier Bay."
+    },
+    {
+      "file": "04-over-the-wall.html",
+      "title": "Over the Wall?",
+      "kicker": "The big mystery",
+      "toc": "What we know about the Wall (and what we don't)",
+      "number": 4,
+      "dek": "A colossal wall runs along the eastern edge of the map. Nobody knows what's on the other side. Yet."
+    },
+    {
+      "file": "05-going-infinite.html",
+      "title": "Going Infinite",
+      "kicker": "The new way to win",
+      "toc": "Infinite Runs, step by step",
+      "number": 5,
+      "dek": "Winning used to be the end. Now it's the beginning. Here's exactly how an Infinite Run works."
+    },
+    {
+      "file": "06-fresh-loot.html",
+      "title": "Fresh Loot",
+      "kicker": "Rated out of five Chug Jugs",
+      "toc": "Every new weapon and gadget, rated",
+      "number": 6,
+      "dek": "Every gun from last season was swept off the shelves. Here's what replaced them, and which ones deserve a slot."
+    },
+    {
+      "file": "07-heal-yeah.html",
+      "title": "Heal Yeah",
+      "kicker": "Health and shields",
+      "toc": "The new healing rules",
+      "number": 7,
+      "dek": "The old limits on bandages and mini shields are gone, and the Victory Crown has had a makeover. Time to rethink your heals."
+    },
+    {
+      "file": "08-eyes-front.html",
+      "title": "Eyes Front",
+      "kicker": "First-person mode",
+      "toc": "Battle Royale First-Person",
+      "number": 8,
+      "dek": "For the first time ever, you can play a whole Battle Royale match looking out through your character's eyes."
+    },
+    {
+      "file": "09-sprite-spotting.html",
+      "title": "Sprite Spotting",
+      "kicker": "The new generation",
+      "toc": "Ten new Sprites and the Spritedeck",
+      "number": 9,
+      "dek": "Ten brand-new Sprites, an Infinite twist on every one of them, and a whole new way to keep track of your collection."
+    },
+    {
+      "file": "10-dressed-for-the-bay.html",
+      "title": "Dressed for the Bay",
+      "kicker": "The Battle Pass",
+      "toc": "Meet the new characters",
+      "number": 10,
+      "dek": "A Sprite medic, a banana in body armour and a wall-smashing rebel. Meet the faces of the new season."
+    },
+    {
+      "file": "11-brick-by-brick.html",
+      "title": "Brick by Brick",
+      "kicker": "LEGO Fortnite",
+      "toc": "Every LEGO Fortnite set, plus LEGO Fortnite Odyssey",
+      "number": 11,
+      "dek": "From a 193-piece burger to a 2,503-piece giant robot bear: every LEGO Fortnite set ever made, and what's new in the game."
+    },
+    {
+      "file": "12-first-drop-game-plan.html",
+      "title": "First Drop Game Plan",
+      "kicker": "Putting it all together",
+      "toc": "Three routes, a loadout and a checklist",
+      "number": 12,
+      "dek": "You've read the guide. Now here's a plan for your first five matches on Barrier Bay."
+    },
+    {
+      "file": "13-coming-soon.html",
+      "title": "Coming Soon",
+      "kicker": "What happens next",
+      "toc": "Winterfest and the rest of the season",
+      "number": 13,
+      "dek": "Snow, presents and a season that still has plenty of secrets to give up."
+    },
+    {
+      "file": "14-quiz.html",
+      "title": "The Barrier Bay Quiz",
+      "kicker": "Test yourself",
+      "toc": "Quiz",
+      "label": "Back of the book",
+      "dek": "Twenty questions. One Chug Jug for every right answer."
+    },
+    {
+      "file": "15-credits.html",
+      "title": "Credits and Sources",
+      "kicker": "The small print",
+      "toc": "Where everything came from",
+      "label": "Back of the book"
+    }
+  ]
+}
